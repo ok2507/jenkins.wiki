@@ -2,13 +2,18 @@
 ****1)selfDecalred**   
 
 
-pipeline {
+    pipeline {  
+ 
     environment {
-        FOO = "BAR"
-    }
-agent any
-    stages {
-        stage("foo") {
+        FOO = "BAR"  
+
+      }  
+
+    agent any  
+
+      stages {  
+
+         stage("foo") {
             steps {
                 sh 'echo "FOO is $FOO"'
             }
